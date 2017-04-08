@@ -4,7 +4,7 @@ DualGAN: unsupervised dual learning for image-to-image translation
 
 # architecture of DualGAN
 
-![day2night](https://github.com/duxingren14/DualGAN/blob/master/0.PNG)
+![day2night](https://github.com/duxingren14/DualGAN/blob/master/0.png)
 
 
 
@@ -55,11 +55,14 @@ maps: https://mega.nz/#!r8xwCBCD!lNBrY_2QO6pyUJziGj7ikPheUL_yXA8xGXFlM3GPL3c
 ![day2night](https://github.com/duxingren14/DualGAN/blob/master/1.PNG)
 ![day2night](https://github.com/duxingren14/DualGAN/blob/master/2.PNG)
 
-![day2night](https://github.com/duxingren14/DualGAN/blob/master/3.PNG)
 
 ![day2night](https://github.com/duxingren14/DualGAN/blob/master/4.PNG)
 
 ![day2night](https://github.com/duxingren14/DualGAN/blob/master/5.PNG)
+
+![day2night](https://github.com/duxingren14/DualGAN/blob/master/3.PNG)
+![day2night](https://github.com/duxingren14/DualGAN/blob/master/6.PNG)
+
 
 
 
