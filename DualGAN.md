@@ -2,6 +2,10 @@
  # DualGAN
 DualGAN: unsupervised dual learning for image-to-image translation
 
+# architecture of DualGAN
+
+![day2night](https://github.com/duxingren14/DualGAN/blob/master/0.PNG)
+
 
 
 # How to setup
